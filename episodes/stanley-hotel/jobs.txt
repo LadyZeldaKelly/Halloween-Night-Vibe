@@ -1,0 +1,7 @@
+# ElevenLabs flow IuhEUYIyNJP8btF2m9jW (Stanley Hotel) — credits from the user's ElevenLabs account
+test-room217-candle  node ObUxSyIewGh7mnjq5OF1  gen xMEvIIvxDl4viuy78v91  190  (AI reconstruction test image)
+00-opening   node 9rQHl1FJck9sjtA9s1Ax  gen BdCmqmBTnawDnhTsiC4r  981   71.4 s
+01-beginning node JOCtlBk3O0I9GzOpfEYg  gen JeDvUolrCWi8omNhMNg8  1195  82.7 s
+02-explosion node F5JBoNM0JNPCYpgLBZ1u  gen gUoOCgE5rYdqmuxjDU5f  1149  80.1 s
+# total 3,515; balance after ≈ 1,680 (resets 4 Dec 2026). PAUSED: waiting for the user's decision (top-up or wait for reset).
+# remaining voice: 03-room217 1472, 04-king 1461, 05-film 1235, 06-piano 1375, 07-before 1199, 08-stay 1767

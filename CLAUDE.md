@@ -22,4 +22,4 @@ script → sources → shot plan + budget (approval) → test image (approval) �
 
 ## Episode 1 — The Stanley Hotel (27 Nov 2026)
 - Approved master narration: episodes/stanley-hotel/script.md (verbatim) → narration.md (spoken only): 1,908 words, 11,836 characters ≈ 13 min at Lady Zelda's normal pace (user asked for ~10 min).
-- ElevenLabs balance 27 Nov: ~5,190 credits left; resets 4 Dec 2026. Voice alone ≈ 11,900 → waiting on the user's credit decision.
+- ElevenLabs flow IuhEUYIyNJP8btF2m9jW; jobs in episodes/stanley-hotel/jobs.txt. User said "Build" (plan approved; "credits manually to the description" = photo credits in the YT description, to confirm). Spent 3,515 (test image + voice opening, ch1, ch2); balance ≈1,680, resets 4 Dec 2026. PAUSED spending until the user decides: top up or wait for reset. Look: dark cinematic realism (test image public/stanley-hotel/img/test-room217-candle.png awaiting OK).
