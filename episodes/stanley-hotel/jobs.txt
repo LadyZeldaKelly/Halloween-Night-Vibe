@@ -7,3 +7,14 @@ test-room217-candle  node ObUxSyIewGh7mnjq5OF1  gen xMEvIIvxDl4viuy78v91  190  (
 # remaining voice: 03-room217 1472, 04-king 1461, 05-film 1235, 06-piano 1375, 07-before 1199, 08-stay 1767
 # --- SECOND ElevenLabs account (300,000 credits, connector switched 27 Nov). Flow eSMjfvV0GGxyZf5VDMA8. Voice "Best Lady Zelda Voice" = rgKV3eVRorUoocUYMdpB here.
 voice-test (opening 2 lines) node 0h0PSZgr53BWJ5DGWDwL gen uGHmOdDLIgRRiZOk5Wr9 272 — measured: pitch 205 Hz vs 180 Hz on account 1, brighter → clones differ; A/B in voice-check/
+# DECISION (user, 27 Nov): option 1 — re-record ALL chapters on account 2 for one consistent voice. Account-1 takes kept in audio/account1-unused/.
+00-opening   node gg8qAUirvARGFBixFKAm  981   66.4 s
+01-beginning node v0fvkQjQQlqpxnAtZdR6 1195   76.0 s
+02-explosion node KoppkPWYzZRDDXlUT3uT 1149   74.4 s
+03-room217   node V0wGKsdzuaaif5FulM2t 1471   94.9 s
+04-king      node x9wNb3cArYWka5ggRVyH 1460   98.5 s
+05-film      node 0vj6J5mYCVhtwL72ux9j 1234   80.4 s
+06-piano     node pTgklNiYAWMCDeV4qX5u 1374   89.2 s
+07-before    node lJUbKLCGpjfyjv2r3DAl 1198   77.8 s
+08-stay      node c5fs4uoBEOU3aZ9AQk90 1766  112.6 s
+# voice on account 2: 11,828 (+272 test) ; assembled public/stanley-hotel/voiceover.mp3 = 13:08.2

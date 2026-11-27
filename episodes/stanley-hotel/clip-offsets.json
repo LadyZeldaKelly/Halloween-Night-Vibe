@@ -1,0 +1,47 @@
+[
+ {
+  "clip": "00-opening",
+  "start": 0.6,
+  "dur": 66.32
+ },
+ {
+  "clip": "01-beginning",
+  "start": 68.52,
+  "dur": 75.92
+ },
+ {
+  "clip": "02-explosion",
+  "start": 146.04,
+  "dur": 74.32
+ },
+ {
+  "clip": "03-room217",
+  "start": 221.96,
+  "dur": 94.88
+ },
+ {
+  "clip": "04-king",
+  "start": 318.44,
+  "dur": 98.48
+ },
+ {
+  "clip": "05-film",
+  "start": 418.52,
+  "dur": 80.32
+ },
+ {
+  "clip": "06-piano",
+  "start": 500.44,
+  "dur": 89.2
+ },
+ {
+  "clip": "07-before",
+  "start": 591.24,
+  "dur": 77.76
+ },
+ {
+  "clip": "08-stay",
+  "start": 670.6,
+  "dur": 112.56
+ }
+]
