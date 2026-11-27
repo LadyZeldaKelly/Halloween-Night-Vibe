@@ -1,0 +1,2166 @@
+{
+ "fps": 30,
+ "totalFrames": 23645,
+ "voiceEnd": 23488,
+ "shots": [
+  {
+   "id": "b000a",
+   "v": "A35",
+   "var": 0,
+   "from": 0,
+   "dur": 144,
+   "fx": [
+    "fog"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "id": "b000b",
+   "v": "A35",
+   "var": 1,
+   "from": 144,
+   "dur": 145,
+   "fx": [
+    "fog"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b001a",
+   "v": "A01",
+   "var": 3,
+   "from": 289,
+   "dur": 131,
+   "title": true,
+   "fx": [],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "id": "b001b",
+   "v": "A01",
+   "var": 4,
+   "from": 420,
+   "dur": 132,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b002a",
+   "v": "A09",
+   "var": 0,
+   "from": 552,
+   "dur": 164,
+   "date": "1911",
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "sfx": [
+    "explosion"
+   ]
+  },
+  {
+   "id": "b003a",
+   "v": "T00",
+   "var": 3,
+   "from": 716,
+   "dur": 78,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b004a",
+   "v": "A16",
+   "var": 0,
+   "from": 794,
+   "dur": 111,
+   "fx": [],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "id": "b004b",
+   "v": "A16",
+   "var": 1,
+   "from": 905,
+   "dur": 112,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b005a",
+   "v": "G:room",
+   "var": 3,
+   "from": 1017,
+   "dur": 58,
+   "fx": [],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "id": "b006a",
+   "v": "A19",
+   "var": 0,
+   "from": 1075,
+   "dur": 99,
+   "date": "1974",
+   "fx": [],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": "b006b",
+   "v": "A19",
+   "var": 1,
+   "from": 1174,
+   "dur": 98,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b007a",
+   "v": "A21",
+   "var": 3,
+   "from": 1272,
+   "dur": 137,
+   "fx": [],
+   "sfx": [
+    "typewriter"
+   ]
+  },
+  {
+   "id": "b008a",
+   "v": "A17",
+   "var": 0,
+   "from": 1409,
+   "dur": 44,
+   "fx": [
+    "flicker"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b009a",
+   "v": "A13",
+   "var": 3,
+   "from": 1453,
+   "dur": 104,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b010a",
+   "v": "ARC:stanley",
+   "var": 0,
+   "from": 1557,
+   "dur": 101,
+   "fx": [],
+   "sfx": [
+    "flash"
+   ]
+  },
+  {
+   "id": "b010b",
+   "v": "ARC:stanley",
+   "var": 1,
+   "from": 1658,
+   "dur": 100,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b011a",
+   "v": "A12",
+   "var": 3,
+   "from": 1758,
+   "dur": 133,
+   "stamp": "HISTORY vs. LEGEND",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b012a",
+   "v": "A01",
+   "var": 0,
+   "from": 1891,
+   "dur": 165,
+   "fx": [],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": "b013a",
+   "v": "A02",
+   "var": 3,
+   "from": 2056,
+   "dur": 154,
+   "chapter": "1 · A REMARKABLE BEGINNING",
+   "label": "ESTES PARK, COLORADO",
+   "fx": [],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": "b014a",
+   "v": "A03",
+   "var": 0,
+   "from": 2210,
+   "dur": 123,
+   "label": "FREELAN OSCAR STANLEY",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b014b",
+   "v": "A03",
+   "var": 1,
+   "from": 2333,
+   "dur": 124,
+   "label": "FREELAN OSCAR STANLEY",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b015a",
+   "v": "A04",
+   "var": 3,
+   "from": 2457,
+   "dur": 112,
+   "label": "THE STANLEY STEAM CAR",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b015b",
+   "v": "A04",
+   "var": 4,
+   "from": 2569,
+   "dur": 111,
+   "label": "THE STANLEY STEAM CAR",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b016a",
+   "v": "A03",
+   "var": 0,
+   "from": 2680,
+   "dur": 90,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b017a",
+   "v": "A02",
+   "var": 3,
+   "from": 2770,
+   "dur": 140,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b017b",
+   "v": "A02",
+   "var": 4,
+   "from": 2910,
+   "dur": 141,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b018a",
+   "v": "A03",
+   "var": 0,
+   "from": 3051,
+   "dur": 66,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b019a",
+   "v": "A01",
+   "var": 3,
+   "from": 3117,
+   "dur": 98,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b019b",
+   "v": "A01",
+   "var": 4,
+   "from": 3215,
+   "dur": 97,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b020a",
+   "v": "ARC:stanley",
+   "var": 0,
+   "from": 3312,
+   "dur": 109,
+   "date": "1909",
+   "fx": [],
+   "sfx": [
+    "flash"
+   ]
+  },
+  {
+   "id": "b021a",
+   "v": "A05",
+   "var": 3,
+   "from": 3421,
+   "dur": 130,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b021b",
+   "v": "A05",
+   "var": 4,
+   "from": 3551,
+   "dur": 130,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b022a",
+   "v": "A06",
+   "var": 0,
+   "from": 3681,
+   "dur": 180,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b023a",
+   "v": "A07",
+   "var": 3,
+   "from": 3861,
+   "dur": 176,
+   "label": "FLORA STANLEY · PIANIST",
+   "fx": [],
+   "sfx": [
+    "piano"
+   ]
+  },
+  {
+   "id": "b024a",
+   "v": "A08",
+   "var": 0,
+   "from": 4037,
+   "dur": 102,
+   "fx": [
+    "flicker"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "id": "b024b",
+   "v": "A08",
+   "var": 1,
+   "from": 4139,
+   "dur": 102,
+   "fx": [
+    "flicker"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b025a",
+   "v": "A17",
+   "var": 3,
+   "from": 4241,
+   "dur": 47,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b026a",
+   "v": "A09",
+   "var": 0,
+   "from": 4288,
+   "dur": 93,
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "sfx": [
+    "explosion"
+   ]
+  },
+  {
+   "id": "b027a",
+   "v": "G:date",
+   "var": 3,
+   "from": 4381,
+   "dur": 78,
+   "text": "JUNE 25, 1911",
+   "chapter": "2 · THE EXPLOSION OF 1911",
+   "fx": [],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "id": "b028a",
+   "v": "A01",
+   "var": 0,
+   "from": 4459,
+   "dur": 118,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b029a",
+   "v": "A08",
+   "var": 3,
+   "from": 4577,
+   "dur": 93,
+   "label": "ACETYLENE-GAS BACKUP LIGHTING",
+   "fx": [],
+   "sfx": [
+    "gas"
+   ]
+  },
+  {
+   "id": "b029b",
+   "v": "A08",
+   "var": 4,
+   "from": 4670,
+   "dur": 94,
+   "label": "ACETYLENE-GAS BACKUP LIGHTING",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b030a",
+   "v": "A09",
+   "var": 0,
+   "from": 4764,
+   "dur": 93,
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "sfx": [
+    "explosion"
+   ]
+  },
+  {
+   "id": "b031a",
+   "v": "A09",
+   "var": 3,
+   "from": 4857,
+   "dur": 109,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b032a",
+   "v": "A10",
+   "var": 0,
+   "from": 4966,
+   "dur": 135,
+   "fx": [
+    "shake"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b033a",
+   "v": "T00",
+   "var": 3,
+   "from": 5101,
+   "dur": 116,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b034a",
+   "v": "A12",
+   "var": 0,
+   "from": 5217,
+   "dur": 109,
+   "stamp": "ACCOUNTS DIFFER",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b034b",
+   "v": "A12",
+   "var": 1,
+   "from": 5326,
+   "dur": 110,
+   "stamp": "ACCOUNTS DIFFER",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b035a",
+   "v": "T00",
+   "var": 3,
+   "from": 5436,
+   "dur": 128,
+   "label": "ELIZABETH WILSON · TRADITIONAL ACCOUNT",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b036a",
+   "v": "T00",
+   "var": 0,
+   "from": 5564,
+   "dur": 122,
+   "label": "ROOM 217",
+   "fx": [],
+   "sfx": [
+    "gas"
+   ]
+  },
+  {
+   "id": "b036b",
+   "v": "T00",
+   "var": 1,
+   "from": 5686,
+   "dur": 122,
+   "label": "ROOM 217",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b037a",
+   "v": "A09",
+   "var": 3,
+   "from": 5808,
+   "dur": 55,
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "id": "b038a",
+   "v": "A11",
+   "var": 0,
+   "from": 5863,
+   "dur": 130,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b039a",
+   "v": "A09",
+   "var": 3,
+   "from": 5993,
+   "dur": 100,
+   "stamp": "DOCUMENTED",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b040a",
+   "v": "A12",
+   "var": 0,
+   "from": 6093,
+   "dur": 146,
+   "stamp": "DETAILS DISPUTED",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b040b",
+   "v": "A12",
+   "var": 1,
+   "from": 6239,
+   "dur": 146,
+   "stamp": "DETAILS DISPUTED",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b041a",
+   "v": "A16",
+   "var": 3,
+   "from": 6385,
+   "dur": 136,
+   "fx": [],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "id": "b041b",
+   "v": "A16",
+   "var": 4,
+   "from": 6521,
+   "dur": 137,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b042a",
+   "v": "A13",
+   "var": 0,
+   "from": 6658,
+   "dur": 118,
+   "chapter": "3 · WHO IS IN ROOM 217?",
+   "fx": [],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": "b043a",
+   "v": "A13",
+   "var": 3,
+   "from": 6776,
+   "dur": 99,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b044a",
+   "v": "A18",
+   "var": 0,
+   "from": 6875,
+   "dur": 54,
+   "fx": [],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "id": "b045a",
+   "v": "A13",
+   "var": 3,
+   "from": 6929,
+   "dur": 93,
+   "fx": [
+    "flicker"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b046a",
+   "v": "A15",
+   "var": 0,
+   "from": 7022,
+   "dur": 61,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b047a",
+   "v": "A14",
+   "var": 3,
+   "from": 7083,
+   "dur": 64,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b048a",
+   "v": "A15",
+   "var": 0,
+   "from": 7147,
+   "dur": 118,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b049a",
+   "v": "G:room",
+   "var": 3,
+   "from": 7265,
+   "dur": 123,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b050a",
+   "v": "A16",
+   "var": 0,
+   "from": 7388,
+   "dur": 168,
+   "stamp": "LEGEND",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b050b",
+   "v": "A16",
+   "var": 1,
+   "from": 7556,
+   "dur": 169,
+   "stamp": "LEGEND",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b051a",
+   "v": "A14",
+   "var": 3,
+   "from": 7725,
+   "dur": 125,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b051b",
+   "v": "A14",
+   "var": 4,
+   "from": 7850,
+   "dur": 124,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b052a",
+   "v": "A34",
+   "var": 0,
+   "from": 7974,
+   "dur": 171,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b053a",
+   "v": "A12",
+   "var": 3,
+   "from": 8145,
+   "dur": 147,
+   "stamp": "REPORTS ≠ EVIDENCE",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b053b",
+   "v": "A12",
+   "var": 4,
+   "from": 8292,
+   "dur": 147,
+   "stamp": "REPORTS ≠ EVIDENCE",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b054a",
+   "v": "A17",
+   "var": 0,
+   "from": 8439,
+   "dur": 108,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b054b",
+   "v": "A17",
+   "var": 1,
+   "from": 8547,
+   "dur": 108,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b055a",
+   "v": "A16",
+   "var": 3,
+   "from": 8655,
+   "dur": 60,
+   "fx": [],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "id": "b056a",
+   "v": "A17",
+   "var": 0,
+   "from": 8715,
+   "dur": 58,
+   "fx": [
+    "flicker"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b057a",
+   "v": "A18",
+   "var": 3,
+   "from": 8773,
+   "dur": 62,
+   "fx": [
+    "shake"
+   ],
+   "sfx": [
+    "slam"
+   ]
+  },
+  {
+   "id": "b058a",
+   "v": "A14",
+   "var": 0,
+   "from": 8835,
+   "dur": 97,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b058b",
+   "v": "A14",
+   "var": 1,
+   "from": 8932,
+   "dur": 97,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b059a",
+   "v": "G:room",
+   "var": 3,
+   "from": 9029,
+   "dur": 158,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b060a",
+   "v": "A13",
+   "var": 0,
+   "from": 9187,
+   "dur": 111,
+   "fx": [
+    "flicker"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b061a",
+   "v": "A19",
+   "var": 3,
+   "from": 9298,
+   "dur": 127,
+   "fx": [],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "id": "b061b",
+   "v": "A19",
+   "var": 4,
+   "from": 9425,
+   "dur": 127,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b062a",
+   "v": "G:date",
+   "var": 0,
+   "from": 9552,
+   "dur": 35,
+   "text": "SEPTEMBER 1974",
+   "chapter": "4 · STEPHEN KING'S STRANGE NIGHT",
+   "fx": [],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "id": "b063a",
+   "v": "A19",
+   "var": 3,
+   "from": 9587,
+   "dur": 110,
+   "label": "STEPHEN & TABITHA KING · ESTES PARK",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b063b",
+   "v": "A19",
+   "var": 4,
+   "from": 9697,
+   "dur": 109,
+   "label": "STEPHEN & TABITHA KING · ESTES PARK",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b064a",
+   "v": "A20",
+   "var": 0,
+   "from": 9806,
+   "dur": 149,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b065a",
+   "v": "A20",
+   "var": 3,
+   "from": 9955,
+   "dur": 144,
+   "label": "THE ONLY GUESTS",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b066a",
+   "v": "ARC:stanley",
+   "var": 0,
+   "from": 10099,
+   "dur": 119,
+   "fx": [],
+   "sfx": [
+    "flash"
+   ]
+  },
+  {
+   "id": "b067a",
+   "v": "A17",
+   "var": 3,
+   "from": 10218,
+   "dur": 49,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b068a",
+   "v": "A13",
+   "var": 0,
+   "from": 10267,
+   "dur": 49,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b069a",
+   "v": "A20",
+   "var": 3,
+   "from": 10316,
+   "dur": 80,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b070a",
+   "v": "A02",
+   "var": 0,
+   "from": 10396,
+   "dur": 112,
+   "fx": [],
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "id": "b071a",
+   "v": "A05",
+   "var": 3,
+   "from": 10508,
+   "dur": 101,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b071b",
+   "v": "A05",
+   "var": 4,
+   "from": 10609,
+   "dur": 102,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b072a",
+   "v": "A13",
+   "var": 0,
+   "from": 10711,
+   "dur": 112,
+   "fx": [
+    "flicker"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b073a",
+   "v": "A24",
+   "var": 3,
+   "from": 10823,
+   "dur": 137,
+   "fx": [],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "id": "b073b",
+   "v": "A24",
+   "var": 4,
+   "from": 10960,
+   "dur": 136,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b074a",
+   "v": "A23",
+   "var": 0,
+   "from": 11096,
+   "dur": 52,
+   "fx": [
+    "shake"
+   ],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "id": "b075a",
+   "v": "A21",
+   "var": 3,
+   "from": 11148,
+   "dur": 156,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b076a",
+   "v": "G:date",
+   "var": 0,
+   "from": 11304,
+   "dur": 132,
+   "text": "1977 · THE SHINING",
+   "fx": [],
+   "sfx": [
+    "typewriter"
+   ]
+  },
+  {
+   "id": "b077a",
+   "v": "A01",
+   "var": 3,
+   "from": 11436,
+   "dur": 95,
+   "stamp": "THE OVERLOOK IS FICTION",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b077b",
+   "v": "A01",
+   "var": 4,
+   "from": 11531,
+   "dur": 96,
+   "stamp": "THE OVERLOOK IS FICTION",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b078a",
+   "v": "A21",
+   "var": 0,
+   "from": 11627,
+   "dur": 141,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b078b",
+   "v": "A21",
+   "var": 1,
+   "from": 11768,
+   "dur": 141,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b079a",
+   "v": "ARC:stanley",
+   "var": 3,
+   "from": 11909,
+   "dur": 160,
+   "fx": [],
+   "sfx": [
+    "flash"
+   ]
+  },
+  {
+   "id": "b079b",
+   "v": "ARC:stanley",
+   "var": 4,
+   "from": 12069,
+   "dur": 159,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b080a",
+   "v": "A01",
+   "var": 0,
+   "from": 12228,
+   "dur": 93,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b080b",
+   "v": "A01",
+   "var": 1,
+   "from": 12321,
+   "dur": 93,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b081a",
+   "v": "A26",
+   "var": 3,
+   "from": 12414,
+   "dur": 141,
+   "fx": [],
+   "sfx": [
+    "projector"
+   ]
+  },
+  {
+   "id": "b082a",
+   "v": "A26",
+   "var": 0,
+   "from": 12555,
+   "dur": 86,
+   "chapter": "5 · THE HOTEL YOU SAW WASN'T THE STANLEY",
+   "fx": [],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": "b083a",
+   "v": "A26",
+   "var": 3,
+   "from": 12641,
+   "dur": 128,
+   "label": "KUBRICK'S FILM · 1980",
+   "fx": [],
+   "sfx": [
+    "projector"
+   ]
+  },
+  {
+   "id": "b083b",
+   "v": "A26",
+   "var": 4,
+   "from": 12769,
+   "dur": 128,
+   "label": "KUBRICK'S FILM · 1980",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b084a",
+   "v": "ARC:stanley",
+   "var": 0,
+   "from": 12897,
+   "dur": 100,
+   "stamp": "NOT THE FILM'S EXTERIOR",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b085a",
+   "v": "ARC:timberline",
+   "var": 3,
+   "from": 12997,
+   "dur": 71,
+   "label": "TIMBERLINE LODGE · OREGON",
+   "fx": [],
+   "sfx": [
+    "flash"
+   ]
+  },
+  {
+   "id": "b086a",
+   "v": "ARC:timberline2",
+   "var": 0,
+   "from": 13068,
+   "dur": 73,
+   "label": "TIMBERLINE LODGE · ENTRANCE",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b087a",
+   "v": "A26",
+   "var": 3,
+   "from": 13141,
+   "dur": 49,
+   "label": "SETS IN ENGLAND",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b088a",
+   "v": "G:flip",
+   "var": 0,
+   "from": 13190,
+   "dur": 287,
+   "fx": [],
+   "sfx": [
+    "boom"
+   ],
+   "flipAt": 246
+  },
+  {
+   "id": "b089a",
+   "v": "G:flip2",
+   "var": 3,
+   "from": 13477,
+   "dur": 123,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b090a",
+   "v": "ARC:stanley",
+   "var": 0,
+   "from": 13600,
+   "dur": 113,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b091a",
+   "v": "A28",
+   "var": 3,
+   "from": 13713,
+   "dur": 71,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b092a",
+   "v": "A28",
+   "var": 0,
+   "from": 13784,
+   "dur": 106,
+   "date": "1997",
+   "label": "TV ADAPTATION · FILMED AT THE STANLEY",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b092b",
+   "v": "A28",
+   "var": 1,
+   "from": 13890,
+   "dur": 107,
+   "label": "TV ADAPTATION · FILMED AT THE STANLEY",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b093a",
+   "v": "A28",
+   "var": 3,
+   "from": 13997,
+   "dur": 155,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b094a",
+   "v": "G:versus",
+   "var": 0,
+   "from": 14152,
+   "dur": 459,
+   "fx": [],
+   "sfx": [],
+   "reveal": [
+    239,
+    309,
+    349,
+    201
+   ]
+  },
+  {
+   "id": "b095a",
+   "v": "A01",
+   "var": 3,
+   "from": 14611,
+   "dur": 131,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b096a",
+   "v": "A32",
+   "var": 0,
+   "from": 14742,
+   "dur": 135,
+   "fx": [],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "id": "b096b",
+   "v": "A32",
+   "var": 1,
+   "from": 14877,
+   "dur": 134,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b097a",
+   "v": "A07",
+   "var": 3,
+   "from": 15011,
+   "dur": 109,
+   "chapter": "6 · THE PIANO THAT PLAYS ITSELF",
+   "fx": [],
+   "sfx": [
+    "piano"
+   ]
+  },
+  {
+   "id": "b097b",
+   "v": "A07",
+   "var": 4,
+   "from": 15120,
+   "dur": 108,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b098a",
+   "v": "A29",
+   "var": 0,
+   "from": 15228,
+   "dur": 141,
+   "stamp": "LEGEND",
+   "fx": [],
+   "sfx": [
+    "piano"
+   ]
+  },
+  {
+   "id": "b098b",
+   "v": "A29",
+   "var": 1,
+   "from": 15369,
+   "dur": 141,
+   "stamp": "LEGEND",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b099a",
+   "v": "A29",
+   "var": 3,
+   "from": 15510,
+   "dur": 113,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b099b",
+   "v": "A29",
+   "var": 4,
+   "from": 15623,
+   "dur": 113,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b100a",
+   "v": "A03",
+   "var": 0,
+   "from": 15736,
+   "dur": 90,
+   "label": "F. O. STANLEY",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b101a",
+   "v": "A30",
+   "var": 3,
+   "from": 15826,
+   "dur": 151,
+   "stamp": "LEGEND",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b101b",
+   "v": "A30",
+   "var": 4,
+   "from": 15977,
+   "dur": 152,
+   "stamp": "LEGEND",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b102a",
+   "v": "A17",
+   "var": 0,
+   "from": 16129,
+   "dur": 71,
+   "fx": [],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "id": "b103a",
+   "v": "A24",
+   "var": 3,
+   "from": 16200,
+   "dur": 51,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b104a",
+   "v": "A17",
+   "var": 0,
+   "from": 16251,
+   "dur": 80,
+   "fx": [
+    "flicker"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b105a",
+   "v": "A18",
+   "var": 3,
+   "from": 16331,
+   "dur": 85,
+   "fx": [],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "id": "b106a",
+   "v": "A35",
+   "var": 0,
+   "from": 16416,
+   "dur": 113,
+   "fx": [
+    "fog"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b106b",
+   "v": "A35",
+   "var": 1,
+   "from": 16529,
+   "dur": 112,
+   "fx": [
+    "fog"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b107a",
+   "v": "A31",
+   "var": 3,
+   "from": 16641,
+   "dur": 164,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b108a",
+   "v": "A31",
+   "var": 0,
+   "from": 16805,
+   "dur": 70,
+   "fx": [],
+   "sfx": [
+    "floor"
+   ]
+  },
+  {
+   "id": "b109a",
+   "v": "A31",
+   "var": 3,
+   "from": 16875,
+   "dur": 50,
+   "fx": [],
+   "sfx": [
+    "pipes"
+   ]
+  },
+  {
+   "id": "b110a",
+   "v": "A17",
+   "var": 0,
+   "from": 16925,
+   "dur": 93,
+   "fx": [],
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "id": "b111a",
+   "v": "A32",
+   "var": 3,
+   "from": 17018,
+   "dur": 113,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b111b",
+   "v": "A32",
+   "var": 4,
+   "from": 17131,
+   "dur": 114,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b112a",
+   "v": "A13",
+   "var": 0,
+   "from": 17245,
+   "dur": 135,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b113a",
+   "v": "G:text",
+   "var": 3,
+   "from": 17380,
+   "dur": 138,
+   "text": "EXPERIENCE ≠ EXPLANATION",
+   "fx": [],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "id": "b114a",
+   "v": "ARC:stanley",
+   "var": 0,
+   "from": 17518,
+   "dur": 109,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b114b",
+   "v": "ARC:stanley",
+   "var": 1,
+   "from": 17627,
+   "dur": 109,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b115a",
+   "v": "A12",
+   "var": 3,
+   "from": 17736,
+   "dur": 114,
+   "chapter": "7 · DID THE GHOST STORIES COME FIRST?",
+   "fx": [],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": "b116a",
+   "v": "A01",
+   "var": 0,
+   "from": 17850,
+   "dur": 93,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b116b",
+   "v": "A01",
+   "var": 1,
+   "from": 17943,
+   "dur": 93,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b117a",
+   "v": "A09",
+   "var": 3,
+   "from": 18036,
+   "dur": 83,
+   "stamp": "DOCUMENTED",
+   "fx": [
+    "flash"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b118a",
+   "v": "ARC:stanley",
+   "var": 0,
+   "from": 18119,
+   "dur": 102,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b119a",
+   "v": "A12",
+   "var": 3,
+   "from": 18221,
+   "dur": 165,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b119b",
+   "v": "A12",
+   "var": 4,
+   "from": 18386,
+   "dur": 166,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b120a",
+   "v": "A21",
+   "var": 0,
+   "from": 18552,
+   "dur": 138,
+   "fx": [],
+   "sfx": [
+    "typewriter"
+   ]
+  },
+  {
+   "id": "b121a",
+   "v": "A32",
+   "var": 3,
+   "from": 18690,
+   "dur": 88,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b122a",
+   "v": "A17",
+   "var": 0,
+   "from": 18778,
+   "dur": 91,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b122b",
+   "v": "A17",
+   "var": 1,
+   "from": 18869,
+   "dur": 92,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b123a",
+   "v": "A16",
+   "var": 3,
+   "from": 18961,
+   "dur": 177,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b124a",
+   "v": "ARC:stanley",
+   "var": 0,
+   "from": 19138,
+   "dur": 130,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b125a",
+   "v": "A05",
+   "var": 3,
+   "from": 19268,
+   "dur": 86,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b126a",
+   "v": "A21",
+   "var": 0,
+   "from": 19354,
+   "dur": 79,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b127a",
+   "v": "A30",
+   "var": 3,
+   "from": 19433,
+   "dur": 142,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b128a",
+   "v": "A35",
+   "var": 0,
+   "from": 19575,
+   "dur": 52,
+   "fx": [
+    "fog"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b129a",
+   "v": "A11",
+   "var": 3,
+   "from": 19627,
+   "dur": 100,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b130a",
+   "v": "A16",
+   "var": 0,
+   "from": 19727,
+   "dur": 91,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b130b",
+   "v": "A16",
+   "var": 1,
+   "from": 19818,
+   "dur": 92,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b131a",
+   "v": "A17",
+   "var": 3,
+   "from": 19910,
+   "dur": 58,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b132a",
+   "v": "G:room",
+   "var": 0,
+   "from": 19968,
+   "dur": 150,
+   "fx": [],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "id": "b133a",
+   "v": "A01",
+   "var": 3,
+   "from": 20118,
+   "dur": 152,
+   "chapter": "8 · WOULD YOU STAY THE NIGHT?",
+   "fx": [],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": "b134a",
+   "v": "A17",
+   "var": 0,
+   "from": 20270,
+   "dur": 72,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b135a",
+   "v": "A09",
+   "var": 3,
+   "from": 20342,
+   "dur": 97,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b136a",
+   "v": "A21",
+   "var": 0,
+   "from": 20439,
+   "dur": 121,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b136b",
+   "v": "A21",
+   "var": 1,
+   "from": 20560,
+   "dur": 121,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b137a",
+   "v": "G:room",
+   "var": 3,
+   "from": 20681,
+   "dur": 116,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b138a",
+   "v": "A33",
+   "var": 0,
+   "from": 20797,
+   "dur": 42,
+   "fx": [],
+   "sfx": [
+    "key"
+   ]
+  },
+  {
+   "id": "b139a",
+   "v": "A18",
+   "var": 3,
+   "from": 20839,
+   "dur": 36,
+   "fx": [],
+   "sfx": [
+    "creak"
+   ]
+  },
+  {
+   "id": "b140a",
+   "v": "A13",
+   "var": 0,
+   "from": 20875,
+   "dur": 106,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b141a",
+   "v": "A13",
+   "var": 3,
+   "from": 20981,
+   "dur": 41,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b142a",
+   "v": "A13",
+   "var": 0,
+   "from": 21022,
+   "dur": 81,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b143a",
+   "v": "A34",
+   "var": 3,
+   "from": 21103,
+   "dur": 100,
+   "label": "3:00 A.M.",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b144a",
+   "v": "A34",
+   "var": 0,
+   "from": 21203,
+   "dur": 47,
+   "fx": [],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "id": "b145a",
+   "v": "A31",
+   "var": 3,
+   "from": 21250,
+   "dur": 63,
+   "fx": [],
+   "sfx": [
+    "floor"
+   ]
+  },
+  {
+   "id": "b146a",
+   "v": "A17",
+   "var": 0,
+   "from": 21313,
+   "dur": 73,
+   "fx": [
+    "flicker"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b147a",
+   "v": "A34",
+   "var": 3,
+   "from": 21386,
+   "dur": 48,
+   "fx": [],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "id": "b148a",
+   "v": "A16",
+   "var": 0,
+   "from": 21434,
+   "dur": 129,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b149a",
+   "v": "A34",
+   "var": 3,
+   "from": 21563,
+   "dur": 40,
+   "fx": [
+    "shake"
+   ],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "id": "b150a",
+   "v": "A31",
+   "var": 0,
+   "from": 21603,
+   "dur": 119,
+   "fx": [],
+   "sfx": [
+    "pipes"
+   ]
+  },
+  {
+   "id": "b151a",
+   "v": "A01",
+   "var": 3,
+   "from": 21722,
+   "dur": 95,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b152a",
+   "v": "ARC:stanley",
+   "var": 0,
+   "from": 21817,
+   "dur": 56,
+   "stamp": "DOCUMENTED",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b153a",
+   "v": "A09",
+   "var": 3,
+   "from": 21873,
+   "dur": 62,
+   "stamp": "DOCUMENTED",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b154a",
+   "v": "A19",
+   "var": 0,
+   "from": 21935,
+   "dur": 68,
+   "stamp": "DOCUMENTED",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b155a",
+   "v": "A32",
+   "var": 3,
+   "from": 22003,
+   "dur": 147,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b156a",
+   "v": "A16",
+   "var": 0,
+   "from": 22150,
+   "dur": 141,
+   "stamp": "UNKNOWN",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b157a",
+   "v": "A35",
+   "var": 3,
+   "from": 22291,
+   "dur": 121,
+   "fx": [
+    "fog"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b158a",
+   "v": "ARC:stanley",
+   "var": 0,
+   "from": 22412,
+   "dur": 62,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b159a",
+   "v": "A29",
+   "var": 3,
+   "from": 22474,
+   "dur": 66,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b160a",
+   "v": "G:room",
+   "var": 0,
+   "from": 22540,
+   "dur": 190,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b161a",
+   "v": "A34",
+   "var": 3,
+   "from": 22730,
+   "dur": 61,
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b162a",
+   "v": "G:question",
+   "var": 0,
+   "from": 22791,
+   "dur": 79,
+   "fx": [],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "id": "b163a",
+   "v": "A34",
+   "var": 3,
+   "from": 22870,
+   "dur": 148,
+   "label": "3:00 A.M.",
+   "fx": [],
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "id": "b164a",
+   "v": "G:text",
+   "var": 0,
+   "from": 23018,
+   "dur": 44,
+   "text": "TELL ME IN THE COMMENTS",
+   "fx": [],
+   "sfx": []
+  },
+  {
+   "id": "b165a",
+   "v": "A01",
+   "var": 3,
+   "from": 23062,
+   "dur": 128,
+   "subscribe": true,
+   "fx": [
+    "fog"
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": "b165b",
+   "v": "A01",
+   "var": 4,
+   "from": 23190,
+   "dur": 129,
+   "fx": [
+    "fog"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "b166a",
+   "v": "A35",
+   "var": 0,
+   "from": 23319,
+   "dur": 326,
+   "end": true,
+   "fx": [
+    "fog"
+   ],
+   "sfx": []
+  }
+ ]
+}
