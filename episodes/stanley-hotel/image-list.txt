@@ -1,0 +1,35 @@
+# AI reconstructions (gpt-image-2.5-sunburst, 16:9, 190 each). Every one gets an on-screen "AI RECONSTRUCTION" label.
+# Prefix: "Wide 16:9 cinematic photorealistic film still, dark atmospheric historical reconstruction, dramatic low-key lighting, cold blue night tones with warm practical lamp light, deep shadows, subtle film grain, restrained colours."
+# Suffix: "No text, no letters, no logos, no watermark."
+A01 Stanley Hotel exterior at night, 1910s
+A02 Estes Park valley + Rocky Mountains at dawn, early 1900s
+A03 Edwardian gentleman (back view) looking at the mountains (F. O. Stanley, no face)
+A04 1900s steam automobile on a mountain road
+A05 Grand hotel lobby 1909, staircase, electric lights
+A06 Elegant hotel dining room 1910, chandeliers
+A07 Woman's hands at a grand piano, 1910s music room (Flora, hands only)
+A08 Wall-mounted acetylene gas lamp fixture in a dark corridor, 1911
+A09 Night explosion in one wing of a grand hotel, fire and debris
+A10 Debris crashing into a dining room, dust, broken ceiling
+A11 Aftermath: hole in the floor, dust in morning light
+A12 Stack of yellowed 1911 newspapers, unreadable blurred print, desk lamp
+A13 Historic hotel room: suitcase on the bed, eerie quiet
+A14 Clothes neatly folded on a bed in moonlight
+A15 Belongings mysteriously rearranged on a dresser
+A16 Faint translucent chambermaid figure at the end of a hallway (back view)
+A17 Long empty hotel corridor at night, wall sconces
+A18 Door slamming / ajar with light spilling into darkness
+A19 Grand white hotel at dusk, late September 1970s, empty car park, first snow clouds
+A20 Empty dining room, chairs upturned on tables, closing for winter, 1970s
+A21 1970s typewriter on a desk by a dark window with mountains, blank paper
+A23 Coiled fire hose in a glass cabinet in an old hotel hallway, ominous
+A24 Small child's shadow running down a corridor wall, fire hose snaking (shadow only)
+A26 1970s film studio soundstage with a hotel-lobby set, lights and scaffolding
+A28 1990s film crew lights and equipment in front of a grand white hotel at night
+A29 Grand piano alone in a dim music room, keys pressed by no one
+A30 Translucent silhouette of an Edwardian gentleman in a hotel lobby (back view)
+A31 Old radiator pipes and creaking floorboards close-up, night
+A32 Modern ghost-tour visitors with flashlights in a hotel corridor
+A33 Hand turning an old brass key in a hotel room door lock
+A34 Hotel room at 3 a.m., bed made, suitcase, light and shadow under the door
+A35 Grand white hotel in night fog, a single lit upstairs window (ending)

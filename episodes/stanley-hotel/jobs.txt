@@ -18,3 +18,4 @@ voice-test (opening 2 lines) node 0h0PSZgr53BWJ5DGWDwL gen uGHmOdDLIgRRiZOk5Wr9 
 07-before    node lJUbKLCGpjfyjv2r3DAl 1198   77.8 s
 08-stay      node c5fs4uoBEOU3aZ9AQk90 1766  112.6 s
 # voice on account 2: 11,828 (+272 test) ; assembled public/stanley-hotel/voiceover.mp3 = 13:08.2
+# AI reconstructions on account 2: 32 x 190 = 6,080 (sessions in image-sessions.txt) → public/stanley-hotel/img/A*.png
