@@ -1,0 +1,11 @@
+node_modules
+node_modules/
+dist
+.DS_Store
+.env
+out/
+.venv-whisperx
+episodes/*/work/
+episodes/*/voiceover.wav
+episodes/*/review/*.mp4
+__pycache__/
